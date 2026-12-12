@@ -26,4 +26,4 @@ Aplicacion por capas (Clean Architecture + SOLID) para registrar, consultar, mod
 
 ## Documentacion
 
-La documentacion detallada (arquitectura, flujos, configuracion y componentes) esta en la carpeta [`Docs`](Docs/Arquitectura.txt).
+La documentacion detallada (arquitectura, flujos, configuracion y componentes) esta en la carpeta [`Docs`](Docs/Arquitectura_Sistema_Usuarios.pdf).
