@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Database/">
+	<File Path="Database/01_CrearBaseDatos.sql" />
+	<File Path="Database/02_Tabla_Usuario.sql" />
+	<File Path="Database/03_sp_Usuario_CRUD.sql" />
+  </Folder>
+  <Project Path="Prueba.Application/Prueba.Application.csproj" />
+  <Project Path="Prueba.Contracts/Prueba.Contracts.csproj" />
+  <Project Path="Prueba.Domain/Prueba.Domain.csproj" />
+  <Project Path="Prueba.Infrastructure/Prueba.Infrastructure.csproj" />
+  <Project Path="Prueba.Services/Prueba.Services.csproj" Id="5b1f6a52-8e4c-4c0d-9b64-3e7a1d2c9f10" />
+  <Project Path="Prueba.Web/Prueba.Web.csproj" Id="200042b6-b0e3-4927-9356-d8f279084afa" />
+</Solution>

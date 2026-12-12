@@ -1,0 +1,175 @@
+
+.contenedor {
+    max-width: 750px;
+}
+
+/* Encabezado */
+.encabezado {
+    margin-bottom: 25px;
+}
+
+.encabezado-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 7px;
+}
+
+.titulo {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 600;
+    color: #24364b;
+}
+
+.descripcion {
+    margin: 0;
+    font-size: 14px;
+    color: #7b8795;
+}
+
+.volver {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 12px;
+    color: #2563eb;
+    background: #eff6ff;
+    border: 1px solid #dbeafe;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: all .2s ease;
+}
+
+    .volver:hover {
+        color: #1d4ed8;
+        background: #dbeafe;
+        border-color: #bfdbfe;
+    }
+
+/* Tarjeta */
+.tarjeta {
+    padding: 28px;
+}
+
+.tarjeta-titulo {
+    margin: 0 0 7px;
+    font-size: 18px;
+}
+
+.tarjeta-descripcion {
+    margin: 0 0 25px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+/* Campos */
+.campo {
+    margin-bottom: 21px;
+}
+
+    .campo label {
+        display: block;
+        margin-bottom: 8px;
+        color: #344b65;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .campo input,
+    .campo select {
+        display: block;
+        width: 100%;
+        height: 43px;
+        padding: 9px 12px;
+        border: 1px solid #d7e0ea;
+        border-radius: 7px;
+        background: #ffffff;
+        color: #334155;
+        font-family: inherit;
+        font-size: 14px;
+        outline: none;
+        transition: border-color .2s, box-shadow .2s;
+    }
+
+        .campo input:focus,
+        .campo select:focus {
+            border-color: #6699cc;
+            box-shadow: 0 0 0 3px rgba(102, 153, 204, .15);
+        }
+
+        .campo input::placeholder {
+            color: #a0aab7;
+        }
+
+/* Validaciones */
+.error {
+    display: block;
+    margin-top: 6px;
+    color: #dc2626;
+    font-size: 12px;
+}
+
+/* Botones */
+.acciones {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid #edf0f4;
+}
+
+.btn {
+    min-width: 115px;
+    height: 40px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s;
+}
+
+.btn-guardar {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+    .btn-guardar:hover {
+        background: #1d4ed8;
+    }
+
+.btn-cancelar {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #dce3eb;
+}
+
+    .btn-cancelar:hover {
+        background: #e2e8f0;
+    }
+
+@media (max-width: 600px) {
+    .encabezado-superior {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .tarjeta {
+        padding: 20px 16px;
+    }
+
+    .acciones {
+        flex-direction: column-reverse;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
